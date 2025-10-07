@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tietoa meistä – Ravintola Mauste</title>
+  <meta name="description" content="Tietoa Ravintola Mausteesta.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ravintola Mauste</h1>
+    <p>Hyvän ruoan ja iloisen tunnelman koti</p>
+    <nav aria-label="Päävalikko">
+      <ul>
+        <li><a href="tietoa.html">Tietoa</a></li>
+        <li><a href="ruokalista.html">Ruokalista</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="varaus.html">Varaus</a></li>
+        <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="about">
+      <h2>Tietoa meistä</h2>
+      <p>
+        Ravintola Mauste on perheomisteinen ravintola, joka tarjoaa
+        suosikkiruokia suomalaisista ja kansainvälisistä raaka-aineista.
+        Keittiömestarimme käyttävät kauden tuoreita aineksia ja valmistavat annokset
+        rakkaudella.
+      </p>
+      <p><strong>Aukiolo:</strong> Ma–Pe 11:00–21:00, La–Su 12:00–22:00</p>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; <span id="year">2025</span> Ravintola Mauste.</p>
+    <p>
+      Seuraa meitä:
+      <a href="#" aria-label="Ravintola Instagram">Instagram</a> |
+      <a href="#" aria-label="Ravintola Facebook">Facebook</a>
+    </p>
+  </footer>
+  <script>
+    (function () {
+      var y = new Date().getFullYear();
+      var el = document.getElementById('year');
+      if (el) el.textContent = y;
+    })();
+  </script>
+</body>
+</html>

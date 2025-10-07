@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Galleria – Ravintola Mauste</title>
+  <meta name="description" content="Ravintola Mausteen galleria.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ravintola Mauste</h1>
+    <p>Hyvän ruoan ja iloisen tunnelman koti</p>
+    <nav aria-label="Päävalikko">
+      <ul>
+        <li><a href="tietoa.html">Tietoa</a></li>
+        <li><a href="ruokalista.html">Ruokalista</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="varaus.html">Varaus</a></li>
+        <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="gallery">
+      <h2>Galleria</h2>
+      <p>Alla muutama kuva ravintolastamme ja annoksistamme:</p>
+      <figure>
+        <img src="kuvat/ravintola1.jpg" alt="Ravintolan sisätila">
+        <figcaption>Ravintolan lämmin sisätila</figcaption>
+      </figure>
+      <figure>
+        <img src="kuvat/paaruoka.jpg" alt="Pääruoka-annos">
+        <figcaption>Esimerkkipääruoka</figcaption>
+      </figure>
+      <figure>
+        <img src="kuvat/jalkiruoka.jpg" alt="Jälkiruoan kuva">
+        <figcaption>Herkkä jälkiruoka</figcaption>
+      </figure>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; <span id="year">2025</span> Ravintola Mauste.</p>
+    <p>
+      Seuraa meitä:
+      <a href="#" aria-label="Ravintola Instagram">Instagram</a> |
+      <a href="#" aria-label="Ravintola Facebook">Facebook</a>
+    </p>
+  </footer>
+  <script>
+    (function () {
+      var y = new Date().getFullYear();
+      var el = document.getElementById('year');
+      if (el) el.textContent = y;
+    })();
+  </script>
+</body>
+</html>

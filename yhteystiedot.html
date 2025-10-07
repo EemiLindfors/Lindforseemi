@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Yhteystiedot – Ravintola Mauste</title>
+  <meta name="description" content="Ravintola Mausteen yhteystiedot.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Ravintola Mauste</h1>
+    <p>Hyvän ruoan ja iloisen tunnelman koti</p>
+    <nav aria-label="Päävalikko">
+      <ul>
+        <li><a href="tietoa.html">Tietoa</a></li>
+        <li><a href="ruokalista.html">Ruokalista</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="varaus.html">Varaus</a></li>
+        <li><a href="yhteystiedot.html">Yhteystiedot</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="contact">
+      <h2>Yhteystiedot</h2>
+      <address>
+        Ravintola Mauste<br>
+        Esimerkkikatu 1<br>
+        00100 Helsinki<br>
+        Puhelin: <a href="tel:+358401234567">+358 40 123 4567</a><br>
+        Sähköposti: <a href="mailto:info@mauste.fi">info@mauste.fi</a>
+      </address>
+      <h3>Ajo-ohjeet</h3>
+      <p>Raitiovaunupysäkki X:n vieressä. Pysäköinti kadunvarressa ja lähistön parkkitaloissa.</p>
+      <div>
+        <p><strong>Sijainti kartalla</strong></p>
+        <iframe
+          title="Ravintolan sijainti"
+          src="https://www.google.com/maps?q=Helsinki&output=embed"
+          width="600" height="450" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; <span id="year">2025</span> Ravintola Mauste.</p>
+    <p>
+      Seuraa meitä:
+      <a href="#" aria-label="Ravintola Instagram">Instagram</a> |
+      <a href="#" aria-label="Ravintola Facebook">Facebook</a>
+    </p>
+  </footer>
+  <script>
+    (function () {
+      var y = new Date().getFullYear();
+      var el = document.getElementById('year');
+      if (el) el.textContent = y;
+    })();
+  </script>
+</body>
+</html>
